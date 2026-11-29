@@ -1,21 +1,5 @@
 [
   {
-    "tick": 1200,
-    "date": "2026-10-21T19:45:55Z",
-    "laws_count": 217,
-    "era": "Crisis Age",
-    "education": 65,
-    "industry": 61,
-    "welfare": 64,
-    "green_policy": 74,
-    "defense": 67,
-    "pollution": 34,
-    "population": 19828,
-    "stability": 1,
-    "treasury": 98861,
-    "active_event": null
-  },
-  {
     "tick": 1201,
     "date": "2026-10-22T02:20:49Z",
     "laws_count": 217,
@@ -1598,5 +1582,21 @@
     "stability": 40,
     "treasury": 12652,
     "active_event": "evt-water-recovery"
+  },
+  {
+    "tick": 1300,
+    "date": "2026-11-29T04:28:47Z",
+    "laws_count": 261,
+    "era": "Modern Era",
+    "education": 89,
+    "industry": 92,
+    "welfare": 95,
+    "green_policy": 100,
+    "defense": 88,
+    "pollution": 44,
+    "population": 30514,
+    "stability": 42,
+    "treasury": 9529,
+    "active_event": null
   }
 ]
