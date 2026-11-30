@@ -22,16 +22,16 @@ No admin. No server. Just a repo, some GitHub Actions, and the citizens who vote
 
 <!-- WORLD-STATE-START -->
 ![Era](https://img.shields.io/badge/Era-Modern_Era-e3b341?style=flat-square&logo=github)
-![Population](https://img.shields.io/badge/Population-31.3K-3fb950?style=flat-square)
-![Treasury](https://img.shields.io/badge/Treasury-9,595_GC-388bfd?style=flat-square)
-![Stability](https://img.shields.io/badge/Stability-44%2F100-bc8cff?style=flat-square)
+![Population](https://img.shields.io/badge/Population-31.4K-3fb950?style=flat-square)
+![Treasury](https://img.shields.io/badge/Treasury-10.1K_GC-388bfd?style=flat-square)
+![Stability](https://img.shields.io/badge/Stability-46%2F100-bc8cff?style=flat-square)
 ![Pollution](https://img.shields.io/badge/Pollution-44%2F100-f85149?style=flat-square)
 ![Laws](https://img.shields.io/badge/Laws-262_enacted-8b949e?style=flat-square)
 <!-- WORLD-STATE-END -->
 
 <!-- STATE_START -->
 **Era:** Modern Era | **Laws enacted:** 262 | [World state](world/WORLD.md)  
-**Next tick:** 2026-11-30T00:00:00Z UTC
+**Next tick:** 2026-11-30T12:00:00Z UTC
 <!-- STATE_END -->
 
 ---
