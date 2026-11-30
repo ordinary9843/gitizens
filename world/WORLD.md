@@ -1,6 +1,6 @@
 # World State
 
-*Last updated: 2026-11-30 — [Law 263](laws/law-263.md)*
+*Last updated: 2026-11-30*
 
 ---
 
