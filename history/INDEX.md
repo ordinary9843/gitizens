@@ -271,3 +271,4 @@
 | 260 | [law-260](../world/laws/law-260.md) | [#1594](https://github.com/ordinary9843/gitizens/issues/1594) Strengthen Welfare | 0+1 0-1 | 2026-11-28 |
 | 261 | [law-261](../world/laws/law-261.md) | [#1596](https://github.com/ordinary9843/gitizens/issues/1596) Strengthen Green Policy | 0+1 0-1 | 2026-11-29 |
 | 262 | [law-262](../world/laws/law-262.md) | [#1597](https://github.com/ordinary9843/gitizens/issues/1597) Strengthen Defense | 0+1 0-1 | 2026-11-29 |
+| 263 | [law-263](../world/laws/law-263.md) | [#1598](https://github.com/ordinary9843/gitizens/issues/1598) Strengthen Education | 0+1 0-1 | 2026-11-30 |
