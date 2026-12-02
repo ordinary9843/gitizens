@@ -1,6 +1,6 @@
 # World State
 
-*Last updated: 2026-12-02 — [Law 264](laws/law-264.md)*
+*Last updated: 2026-12-02*
 
 ---
 
