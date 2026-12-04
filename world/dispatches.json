@@ -1,12 +1,5 @@
 [
   {
-    "tick": 1297,
-    "date": "2026-11-27",
-    "narrative": "Tick 1297: autonomous tick applied \u00b7 1 law enacted.",
-    "changes": "autonomous tick applied \u00b7 1 law enacted",
-    "metrics": "population 29.5K \u00b7 treasury 12.9K GC \u00b7 stability 36/100 \u00b7 pollution 44/100"
-  },
-  {
     "tick": 1298,
     "date": "2026-11-28",
     "narrative": "Tick 1298: autonomous tick applied \u00b7 1 law enacted.",
@@ -68,5 +61,12 @@
     "narrative": "Tick 1306: autonomous tick applied.",
     "changes": "autonomous tick applied",
     "metrics": "population 35.4K \u00b7 treasury 7,554 GC \u00b7 stability 62/100 \u00b7 pollution 44/100"
+  },
+  {
+    "tick": 1307,
+    "date": "2026-12-04",
+    "narrative": "Tick 1307: autonomous tick applied.",
+    "changes": "autonomous tick applied",
+    "metrics": "population 37.1K \u00b7 treasury 8,471 GC \u00b7 stability 62/100 \u00b7 pollution 44/100"
   }
 ]
