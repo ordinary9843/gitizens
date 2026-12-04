@@ -1,21 +1,5 @@
 [
   {
-    "tick": 1208,
-    "date": "2026-10-24T12:19:29Z",
-    "laws_count": 220,
-    "era": "Crisis Age",
-    "education": 70,
-    "industry": 65,
-    "welfare": 69,
-    "green_policy": 73,
-    "defense": 67,
-    "pollution": 34,
-    "population": 19813,
-    "stability": 4,
-    "treasury": 93878,
-    "active_event": null
-  },
-  {
     "tick": 1209,
     "date": "2026-10-24T18:26:52Z",
     "laws_count": 220,
@@ -1597,6 +1581,22 @@
     "population": 37129,
     "stability": 62,
     "treasury": 8471,
+    "active_event": null
+  },
+  {
+    "tick": 1308,
+    "date": "2026-12-04T22:52:14Z",
+    "laws_count": 264,
+    "era": "Modern Era",
+    "education": 88,
+    "industry": 86,
+    "welfare": 93,
+    "green_policy": 98,
+    "defense": 86,
+    "pollution": 44,
+    "population": 37203,
+    "stability": 62,
+    "treasury": 8924,
     "active_event": null
   }
 ]
