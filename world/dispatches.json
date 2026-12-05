@@ -1,12 +1,5 @@
 [
   {
-    "tick": 1299,
-    "date": "2026-11-28",
-    "narrative": "Tick 1299: autonomous tick applied \u00b7 event: Water Resource Recovery.",
-    "changes": "autonomous tick applied \u00b7 event: Water Resource Recovery",
-    "metrics": "population 30.6K \u00b7 treasury 12.7K GC \u00b7 stability 40/100 \u00b7 pollution 44/100"
-  },
-  {
     "tick": 1300,
     "date": "2026-11-29",
     "narrative": "Tick 1300: autonomous tick applied \u00b7 1 law enacted.",
@@ -67,6 +60,13 @@
     "date": "2026-12-04",
     "narrative": "Tick 1308: autonomous tick applied.",
     "changes": "autonomous tick applied",
+    "metrics": "population 37.2K \u00b7 treasury 8,924 GC \u00b7 stability 62/100 \u00b7 pollution 44/100"
+  },
+  {
+    "tick": 1309,
+    "date": "2026-12-05",
+    "narrative": "Tick 1309: quiet tick.",
+    "changes": "quiet tick",
     "metrics": "population 37.2K \u00b7 treasury 8,924 GC \u00b7 stability 62/100 \u00b7 pollution 44/100"
   }
 ]
