@@ -4,15 +4,15 @@
   "last_enacted": "2026-12-02",
   "founded_date": "2026-06-10",
   "world_summary": "",
-  "treasury": 9381,
+  "treasury": 9841,
   "currency": "Git Coins",
   "stars_last_counted": 8,
   "education": 87,
-  "industry": 86,
+  "industry": 85,
   "welfare": 92,
-  "green_policy": 98,
+  "green_policy": 97,
   "defense": 86,
-  "population": 37767,
+  "population": 37806,
   "pollution": 44,
   "stability": 62,
   "tags_applied": [
@@ -36,5 +36,5 @@
     "tkersey"
   ],
   "last_narrator_date": "2026-07-30T03:15:03.509578+00:00",
-  "next_tick_at": "2026-12-06T00:00:00Z"
+  "next_tick_at": "2026-12-06T12:00:00Z"
 }
