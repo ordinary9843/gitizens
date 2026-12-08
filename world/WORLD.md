@@ -1,6 +1,6 @@
 # World State
 
-*Last updated: 2026-12-07*
+*Last updated: 2026-12-08*
 
 ---
 
@@ -11,16 +11,16 @@
 | Era | Modern Era |
 | Laws enacted | 265 |
 | Last enacted | 2026-12-06 |
-| Treasury | 11,286 Git Coins |
+| Treasury | 12,072 Git Coins |
 
 ### Policy
 
 | Metric | Value |
 |--------|-------|
-| Education | 87/100 |
-| Industry | 87/100 |
+| Education | 86/100 |
+| Industry | 86/100 |
 | Welfare | 91/100 |
-| Green Policy | 95/100 |
+| Green Policy | 94/100 |
 | Defense | 85/100 |
 | Pollution *(derived)* | 44/100 |
 
