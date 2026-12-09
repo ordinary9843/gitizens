@@ -1,21 +1,5 @@
 [
   {
-    "tick": 1216,
-    "date": "2026-10-27T02:48:20Z",
-    "laws_count": 222,
-    "era": "Crisis Age",
-    "education": 68,
-    "industry": 69,
-    "welfare": 69,
-    "green_policy": 73,
-    "defense": 72,
-    "pollution": 34,
-    "population": 19375,
-    "stability": 8,
-    "treasury": 91320,
-    "active_event": null
-  },
-  {
     "tick": 1217,
     "date": "2026-10-27T13:44:16Z",
     "laws_count": 223,
@@ -1598,5 +1582,21 @@
     "stability": 62,
     "treasury": 12072,
     "active_event": "evt-asteroid-mining"
+  },
+  {
+    "tick": 1316,
+    "date": "2026-12-09T01:30:49Z",
+    "laws_count": 266,
+    "era": "Modern Era",
+    "education": 84,
+    "industry": 86,
+    "welfare": 91,
+    "green_policy": 98,
+    "defense": 84,
+    "pollution": 44,
+    "population": 40132,
+    "stability": 62,
+    "treasury": 12527,
+    "active_event": null
   }
 ]
