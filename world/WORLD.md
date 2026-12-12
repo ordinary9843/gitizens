@@ -1,6 +1,6 @@
 # World State
 
-*Last updated: 2026-12-12 — [Law 268](laws/law-268.md)*
+*Last updated: 2026-12-12*
 
 ---
 
