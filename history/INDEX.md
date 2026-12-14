@@ -277,3 +277,4 @@
 | 266 | [law-266](../world/laws/law-266.md) | [#1606](https://github.com/ordinary9843/gitizens/issues/1606) Strengthen Green Policy | 0+1 0-1 | 2026-12-09 |
 | 267 | [law-267](../world/laws/law-267.md) | [#1609](https://github.com/ordinary9843/gitizens/issues/1609) Strengthen Green Policy | 0+1 0-1 | 2026-12-11 |
 | 268 | [law-268](../world/laws/law-268.md) | [#1611](https://github.com/ordinary9843/gitizens/issues/1611) Strengthen Education | 0+1 0-1 | 2026-12-12 |
+| 269 | [law-269](../world/laws/law-269.md) | [#1613](https://github.com/ordinary9843/gitizens/issues/1613) Strengthen Green Policy | 0+1 0-1 | 2026-12-14 |
