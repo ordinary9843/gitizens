@@ -1,12 +1,5 @@
 [
   {
-    "tick": 1314,
-    "date": "2026-12-07",
-    "narrative": "Tick 1314: autonomous tick applied.",
-    "changes": "autonomous tick applied",
-    "metrics": "population 39.6K \u00b7 treasury 11.3K GC \u00b7 stability 62/100 \u00b7 pollution 44/100"
-  },
-  {
     "tick": 1315,
     "date": "2026-12-08",
     "narrative": "Tick 1315: autonomous tick applied \u00b7 event: Asteroid Mining Opportunity.",
@@ -68,5 +61,12 @@
     "narrative": "Tick 1323: autonomous tick applied \u00b7 1 law enacted.",
     "changes": "autonomous tick applied \u00b7 1 law enacted",
     "metrics": "population 42.3K \u00b7 treasury 16.3K GC \u00b7 stability 62/100 \u00b7 pollution 44/100"
+  },
+  {
+    "tick": 1324,
+    "date": "2026-12-15",
+    "narrative": "Tick 1324: autonomous tick applied.",
+    "changes": "autonomous tick applied",
+    "metrics": "population 42.9K \u00b7 treasury 17.2K GC \u00b7 stability 62/100 \u00b7 pollution 44/100"
   }
 ]
