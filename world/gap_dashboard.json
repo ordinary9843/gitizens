@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-15T04:13:09.864875+00:00",
+  "updated_at": "2026-12-16T03:19:09.584251+00:00",
   "pending": [],
-  "at_risk": [],
+  "at_risk": [
+    {
+      "name": "Heavy Industry Zone",
+      "metric": "industry",
+      "current": 71,
+      "removal_at": 70
+    }
+  ],
   "milestones_pending": [
     {
       "tag": "crisis/pollution-crisis",
