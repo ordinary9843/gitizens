@@ -1,28 +1,29 @@
 {
-  "updated_at": "2026-12-16T18:30:46.446567+00:00",
-  "pending": [],
-  "at_risk": [
+  "updated_at": "2026-12-17T03:50:27.631748+00:00",
+  "pending": [
     {
       "name": "Heavy Industry Zone",
       "metric": "industry",
       "current": 66,
-      "removal_at": 70
+      "target": 80,
+      "gap": 14
     }
   ],
+  "at_risk": [],
   "milestones_pending": [
     {
       "tag": "crisis/pollution-crisis",
       "metric": "pollution",
-      "current": 43,
+      "current": 42,
       "target": 60,
-      "gap": 17
+      "gap": 18
     },
     {
       "tag": "recovery/air-cleaned",
       "metric": "pollution",
-      "current": 43,
+      "current": 42,
       "target": 20,
-      "gap": 23
+      "gap": 22
     }
   ],
   "milestones_achieved": [
