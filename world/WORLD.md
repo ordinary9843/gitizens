@@ -1,6 +1,6 @@
 # World State
 
-*Last updated: 2026-12-16*
+*Last updated: 2026-12-17 — [Law 271](laws/law-271.md)*
 
 ---
 
@@ -9,20 +9,20 @@
 | Field | Value |
 |-------|-------|
 | Era | Modern Era |
-| Laws enacted | 270 |
-| Last enacted | 2026-12-16 |
-| Treasury | 17,524 Git Coins |
+| Laws enacted | 271 |
+| Last enacted | 2026-12-17 |
+| Treasury | 16,474 Git Coins |
 
 ### Policy
 
 | Metric | Value |
 |--------|-------|
-| Education | 83/100 |
+| Education | 82/100 |
 | Industry | 66/100 |
-| Welfare | 89/100 |
+| Welfare | 88/100 |
 | Green Policy | 100/100 |
 | Defense | 82/100 |
-| Pollution *(derived)* | 43/100 |
+| Pollution *(derived)* | 42/100 |
 
 ---
 
@@ -59,7 +59,6 @@
 |----|------|----------|---------|
 | `sec-001` | Manufacturing District | [Law 007](laws/law-007.md) | industry >= 25 |
 | `sec-007` | Industrial Complex | [Law 210](laws/law-210.md) | industry >= 55 |
-| `sec-008` | Heavy Industry Zone | [Law 230](laws/law-230.md) | industry >= 80 |
 
 ---
 
@@ -79,3 +78,4 @@
 | `sec-004` | Smog Zone | [Law 090](laws/law-090.md) | pollution < 48 |
 | `sec-005` | Smog Zone | [Law 174](laws/law-174.md) | pollution < 48 |
 | `sec-006` | Industrial Complex | [Law 200](laws/law-200.md) | industry < 45 |
+| `sec-008` | Heavy Industry Zone | [Law 271](laws/law-271.md) | industry < 70 |
