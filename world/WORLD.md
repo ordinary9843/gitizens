@@ -11,7 +11,7 @@
 | Era | Modern Era |
 | Laws enacted | 271 |
 | Last enacted | 2026-12-17 |
-| Treasury | 16,474 Git Coins |
+| Treasury | 16,773 Git Coins |
 
 ### Policy
 
@@ -19,10 +19,10 @@
 |--------|-------|
 | Education | 82/100 |
 | Industry | 66/100 |
-| Welfare | 88/100 |
-| Green Policy | 100/100 |
+| Welfare | 87/100 |
+| Green Policy | 99/100 |
 | Defense | 82/100 |
-| Pollution *(derived)* | 42/100 |
+| Pollution *(derived)* | 41/100 |
 
 ---
 
