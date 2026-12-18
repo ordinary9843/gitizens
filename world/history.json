@@ -1,21 +1,5 @@
 [
   {
-    "tick": 1230,
-    "date": "2026-10-31T19:37:40Z",
-    "laws_count": 228,
-    "era": "Crisis Age",
-    "education": 83,
-    "industry": 79,
-    "welfare": 80,
-    "green_policy": 78,
-    "defense": 81,
-    "pollution": 37,
-    "population": 18544,
-    "stability": 9,
-    "treasury": 77699,
-    "active_event": null
-  },
-  {
     "tick": 1231,
     "date": "2026-11-01T03:03:53Z",
     "laws_count": 229,
@@ -1598,5 +1582,21 @@
     "stability": 60,
     "treasury": 16773,
     "active_event": null
+  },
+  {
+    "tick": 1330,
+    "date": "2026-12-18T03:05:26Z",
+    "laws_count": 272,
+    "era": "Modern Era",
+    "education": 82,
+    "industry": 66,
+    "welfare": 82,
+    "green_policy": 100,
+    "defense": 82,
+    "pollution": 41,
+    "population": 45206,
+    "stability": 60,
+    "treasury": 14626,
+    "active_event": "evt-immigration-wave"
   }
 ]

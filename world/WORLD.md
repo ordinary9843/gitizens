@@ -1,6 +1,6 @@
 # World State
 
-*Last updated: 2026-12-18 — [Law 272](laws/law-272.md)*
+*Last updated: 2026-12-18*
 
 ---
 
@@ -19,7 +19,7 @@
 |--------|-------|
 | Education | 82/100 |
 | Industry | 66/100 |
-| Welfare | 87/100 |
+| Welfare | 82/100 |
 | Green Policy | 100/100 |
 | Defense | 82/100 |
 | Pollution *(derived)* | 41/100 |
