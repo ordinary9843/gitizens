@@ -1,21 +1,5 @@
 [
   {
-    "tick": 1233,
-    "date": "2026-11-01T19:57:27Z",
-    "laws_count": 229,
-    "era": "Crisis Age",
-    "education": 82,
-    "industry": 82,
-    "welfare": 79,
-    "green_policy": 83,
-    "defense": 80,
-    "pollution": 38,
-    "population": 18918,
-    "stability": 11,
-    "treasury": 78158,
-    "active_event": "evt-bull-market"
-  },
-  {
     "tick": 1234,
     "date": "2026-11-02T03:14:54Z",
     "laws_count": 230,
@@ -1597,6 +1581,22 @@
     "population": 45667,
     "stability": 52,
     "treasury": 14385,
+    "active_event": null
+  },
+  {
+    "tick": 1333,
+    "date": "2026-12-19T03:00:02Z",
+    "laws_count": 274,
+    "era": "Modern Era",
+    "education": 82,
+    "industry": 76,
+    "welfare": 82,
+    "green_policy": 99,
+    "defense": 81,
+    "pollution": 40,
+    "population": 45667,
+    "stability": 52,
+    "treasury": 13729,
     "active_event": null
   }
 ]
