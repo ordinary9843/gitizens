@@ -1,21 +1,5 @@
 [
   {
-    "tick": 1234,
-    "date": "2026-11-02T03:14:54Z",
-    "laws_count": 230,
-    "era": "Crisis Age",
-    "education": 82,
-    "industry": 87,
-    "welfare": 87,
-    "green_policy": 82,
-    "defense": 79,
-    "pollution": 38,
-    "population": 19761,
-    "stability": 12,
-    "treasury": 65482,
-    "active_event": "evt-anti-aging-drug"
-  },
-  {
     "tick": 1235,
     "date": "2026-11-02T17:33:30Z",
     "laws_count": 231,
@@ -1597,6 +1581,22 @@
     "population": 45667,
     "stability": 52,
     "treasury": 13729,
+    "active_event": null
+  },
+  {
+    "tick": 1334,
+    "date": "2026-12-19T13:42:09Z",
+    "laws_count": 274,
+    "era": "Modern Era",
+    "education": 81,
+    "industry": 76,
+    "welfare": 82,
+    "green_policy": 99,
+    "defense": 81,
+    "pollution": 39,
+    "population": 45008,
+    "stability": 54,
+    "treasury": 14145,
     "active_event": null
   }
 ]
