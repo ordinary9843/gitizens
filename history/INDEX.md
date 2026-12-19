@@ -282,3 +282,4 @@
 | 271 | [law-271](../world/laws/law-271.md) | [#1618](https://github.com/ordinary9843/gitizens/issues/1618) Strengthen Green Policy | 0+1 0-1 | 2026-12-17 |
 | 272 | [law-272](../world/laws/law-272.md) | [#1619](https://github.com/ordinary9843/gitizens/issues/1619) Strengthen Green Policy | 0+1 0-1 | 2026-12-18 |
 | 273 | [law-273](../world/laws/law-273.md) | [#1621](https://github.com/ordinary9843/gitizens/issues/1621) Strengthen Industry | 0+1 0-1 | 2026-12-18 |
+| 274 | [law-274](../world/laws/law-274.md) | [#1622](https://github.com/ordinary9843/gitizens/issues/1622) Strengthen Industry | 0+1 0-1 | 2026-12-19 |
