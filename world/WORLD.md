@@ -1,6 +1,6 @@
 # World State
 
-*Last updated: 2026-12-19*
+*Last updated: 2026-12-20 — [Law 275](laws/law-275.md)*
 
 ---
 
@@ -9,16 +9,16 @@
 | Field | Value |
 |-------|-------|
 | Era | Modern Era |
-| Laws enacted | 274 |
-| Last enacted | 2026-12-19 |
-| Treasury | 14,145 Git Coins |
+| Laws enacted | 275 |
+| Last enacted | 2026-12-20 |
+| Treasury | 13,395 Git Coins |
 
 ### Policy
 
 | Metric | Value |
 |--------|-------|
 | Education | 81/100 |
-| Industry | 76/100 |
+| Industry | 81/100 |
 | Welfare | 82/100 |
 | Green Policy | 99/100 |
 | Defense | 81/100 |
@@ -59,6 +59,7 @@
 |----|------|----------|---------|
 | `sec-001` | Manufacturing District | [Law 007](laws/law-007.md) | industry >= 25 |
 | `sec-007` | Industrial Complex | [Law 210](laws/law-210.md) | industry >= 55 |
+| `sec-009` | Heavy Industry Zone | [Law 275](laws/law-275.md) | industry >= 80 |
 
 ---
 

@@ -1,0 +1,7 @@
+{
+  "id": "sec-009",
+  "name": "Heavy Industry Zone",
+  "built_law": 275,
+  "built_at": "2026-12-20T02:44:51.518790+00:00",
+  "auto_trigger": "industry >= 80"
+}
