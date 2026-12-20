@@ -4,17 +4,17 @@
   "last_enacted": "2026-12-20",
   "founded_date": "2026-06-10",
   "world_summary": "",
-  "treasury": 13395,
+  "treasury": 13862,
   "currency": "Git Coins",
   "stars_last_counted": 8,
   "education": 81,
   "industry": 81,
   "welfare": 82,
-  "green_policy": 99,
+  "green_policy": 98,
   "defense": 81,
-  "population": 45008,
+  "population": 45334,
   "pollution": 39,
-  "stability": 54,
+  "stability": 56,
   "tags_applied": [
     "era/founding-era",
     "milestone/educated-society",
@@ -36,5 +36,5 @@
     "tkersey"
   ],
   "last_narrator_date": "2026-07-30T03:15:03.509578+00:00",
-  "next_tick_at": "2026-12-20T10:00:00Z"
+  "next_tick_at": "2026-12-20T21:00:00Z"
 }
