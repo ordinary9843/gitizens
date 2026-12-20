@@ -1,21 +1,5 @@
 [
   {
-    "tick": 1238,
-    "date": "2026-11-03T21:21:21Z",
-    "laws_count": 232,
-    "era": "Crisis Age",
-    "education": 83,
-    "industry": 85,
-    "welfare": 91,
-    "green_policy": 85,
-    "defense": 83,
-    "pollution": 41,
-    "population": 19283,
-    "stability": 18,
-    "treasury": 65207,
-    "active_event": "evt-medical-robots"
-  },
-  {
     "tick": 1239,
     "date": "2026-11-04T03:48:42Z",
     "laws_count": 233,
@@ -1586,6 +1570,22 @@
   {
     "tick": 1337,
     "date": "2026-12-20T13:56:15Z",
+    "laws_count": 275,
+    "era": "Modern Era",
+    "education": 81,
+    "industry": 81,
+    "welfare": 82,
+    "green_policy": 98,
+    "defense": 81,
+    "pollution": 39,
+    "population": 45334,
+    "stability": 56,
+    "treasury": 13862,
+    "active_event": null
+  },
+  {
+    "tick": 1338,
+    "date": "2026-12-20T19:41:31Z",
     "laws_count": 275,
     "era": "Modern Era",
     "education": 81,
