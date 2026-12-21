@@ -1,21 +1,5 @@
 [
   {
-    "tick": 1240,
-    "date": "2026-11-04T15:51:03Z",
-    "laws_count": 234,
-    "era": "Crisis Age",
-    "education": 82,
-    "industry": 85,
-    "welfare": 91,
-    "green_policy": 89,
-    "defense": 88,
-    "pollution": 41,
-    "population": 19315,
-    "stability": 20,
-    "treasury": 63021,
-    "active_event": null
-  },
-  {
     "tick": 1241,
     "date": "2026-11-04T21:37:39Z",
     "laws_count": 234,
@@ -1598,5 +1582,21 @@
     "stability": 58,
     "treasury": 13773,
     "active_event": "evt-medical-breakthrough"
+  },
+  {
+    "tick": 1340,
+    "date": "2026-12-21T17:23:18Z",
+    "laws_count": 276,
+    "era": "Modern Era",
+    "education": 80,
+    "industry": 81,
+    "welfare": 91,
+    "green_policy": 97,
+    "defense": 84,
+    "pollution": 39,
+    "population": 46760,
+    "stability": 60,
+    "treasury": 14224,
+    "active_event": null
   }
 ]
