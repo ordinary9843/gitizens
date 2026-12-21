@@ -9,10 +9,10 @@
   "stars_last_counted": 8,
   "education": 80,
   "industry": 81,
-  "welfare": 81,
+  "welfare": 91,
   "green_policy": 97,
   "defense": 85,
-  "population": 46108,
+  "population": 46408,
   "pollution": 39,
   "stability": 58,
   "tags_applied": [
@@ -36,5 +36,5 @@
     "tkersey"
   ],
   "last_narrator_date": "2026-07-30T03:15:03.509578+00:00",
-  "next_tick_at": "2026-12-21T03:00:00Z"
+  "next_tick_at": "2026-12-21T11:00:00Z"
 }

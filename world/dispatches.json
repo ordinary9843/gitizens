@@ -1,12 +1,5 @@
 [
   {
-    "tick": 1329,
-    "date": "2026-12-17",
-    "narrative": "Tick 1329: quiet tick.",
-    "changes": "quiet tick",
-    "metrics": "population 44.7K \u00b7 treasury 16.8K GC \u00b7 stability 60/100 \u00b7 pollution 41/100"
-  },
-  {
     "tick": 1330,
     "date": "2026-12-18",
     "narrative": "Tick 1330: 1 law enacted \u00b7 event: Surge in Immigration.",
@@ -68,5 +61,12 @@
     "narrative": "Tick 1338: quiet tick.",
     "changes": "quiet tick",
     "metrics": "population 45.3K \u00b7 treasury 13.9K GC \u00b7 stability 56/100 \u00b7 pollution 39/100"
+  },
+  {
+    "tick": 1339,
+    "date": "2026-12-21",
+    "narrative": "Tick 1339: autonomous tick applied \u00b7 1 law enacted \u00b7 event: Major Medical Breakthrough.",
+    "changes": "autonomous tick applied \u00b7 1 law enacted \u00b7 event: Major Medical Breakthrough",
+    "metrics": "population 46.4K \u00b7 treasury 13.8K GC \u00b7 stability 58/100 \u00b7 pollution 39/100"
   }
 ]

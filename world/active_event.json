@@ -1,1 +1,23 @@
-{}
+{
+  "id": "evt-medical-breakthrough",
+  "category": "health",
+  "rarity": "common",
+  "title": "Major Medical Breakthrough",
+  "description": "A domestic medical institution has announced it has overcome a disease that has long plagued humanity, attracting global attention.",
+  "flavor": "The lead researcher said they never imagined they would live to see this day.",
+  "trigger_conditions": {},
+  "immediate_effects": {
+    "welfare": 10,
+    "population": 300
+  },
+  "default_consequence": {},
+  "response_consequence": {
+    "welfare": 8,
+    "education": 5
+  },
+  "response_hint": "Passing a medical industry revitalisation act can turn the breakthrough into an economic and diplomatic advantage.",
+  "duration_hours": 4,
+  "issue_label": "event",
+  "fired_at": "2026-12-21T03:00:22.119254+00:00",
+  "issue_number": 1626
+}
