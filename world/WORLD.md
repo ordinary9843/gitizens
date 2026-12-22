@@ -1,6 +1,6 @@
 # World State
 
-*Last updated: 2026-12-22 — [Law 277](laws/law-277.md)*
+*Last updated: 2026-12-22*
 
 ---
 
