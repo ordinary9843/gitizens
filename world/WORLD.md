@@ -1,6 +1,6 @@
 # World State
 
-*Last updated: 2026-12-22 — [Law 278](laws/law-278.md)*
+*Last updated: 2026-12-22*
 
 ---
 
@@ -11,14 +11,14 @@
 | Era | Modern Era |
 | Laws enacted | 278 |
 | Last enacted | 2026-12-22 |
-| Treasury | 13,604 Git Coins |
+| Treasury | 13,554 Git Coins |
 
 ### Policy
 
 | Metric | Value |
 |--------|-------|
 | Education | 85/100 |
-| Industry | 86/100 |
+| Industry | 76/100 |
 | Welfare | 90/100 |
 | Green Policy | 96/100 |
 | Defense | 82/100 |
