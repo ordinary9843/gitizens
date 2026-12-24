@@ -1,21 +1,5 @@
 [
   {
-    "tick": 1247,
-    "date": "2026-11-06T21:09:51Z",
-    "laws_count": 236,
-    "era": "Crisis Age",
-    "education": 86,
-    "industry": 85,
-    "welfare": 100,
-    "green_policy": 93,
-    "defense": 87,
-    "pollution": 41,
-    "population": 21258,
-    "stability": 16,
-    "treasury": 62431,
-    "active_event": "evt-super-vaccine"
-  },
-  {
     "tick": 1248,
     "date": "2026-11-07T03:38:56Z",
     "laws_count": 236,
@@ -1597,6 +1581,22 @@
     "population": 47002,
     "stability": 55,
     "treasury": 12653,
+    "active_event": null
+  },
+  {
+    "tick": 1347,
+    "date": "2026-12-24T04:00:28Z",
+    "laws_count": 280,
+    "era": "Modern Era",
+    "education": 85,
+    "industry": 86,
+    "welfare": 89,
+    "green_policy": 95,
+    "defense": 81,
+    "pollution": 39,
+    "population": 46458,
+    "stability": 57,
+    "treasury": 10951,
     "active_event": null
   }
 ]

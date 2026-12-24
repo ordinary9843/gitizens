@@ -1,6 +1,6 @@
 # World State
 
-*Last updated: 2026-12-24 — [Law 280](laws/law-280.md)*
+*Last updated: 2026-12-24*
 
 ---
 
