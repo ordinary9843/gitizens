@@ -11,7 +11,7 @@
 | Era | Modern Era |
 | Laws enacted | 280 |
 | Last enacted | 2026-12-24 |
-| Treasury | 10,951 Git Coins |
+| Treasury | 11,469 Git Coins |
 
 ### Policy
 
