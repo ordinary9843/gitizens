@@ -1,12 +1,5 @@
 [
   {
-    "tick": 1342,
-    "date": "2026-12-22",
-    "narrative": "Tick 1342: autonomous tick applied \u00b7 1 law enacted \u00b7 event: Trade Embargo.",
-    "changes": "autonomous tick applied \u00b7 1 law enacted \u00b7 event: Trade Embargo",
-    "metrics": "population 46.3K \u00b7 treasury 13.6K GC \u00b7 stability 61/100 \u00b7 pollution 39/100"
-  },
-  {
     "tick": 1343,
     "date": "2026-12-22",
     "narrative": "Tick 1343: quiet tick.",
@@ -67,6 +60,13 @@
     "date": "2026-12-25",
     "narrative": "Tick 1351: autonomous tick applied.",
     "changes": "autonomous tick applied",
+    "metrics": "population 46.6K \u00b7 treasury 11.3K GC \u00b7 stability 61/100 \u00b7 pollution 39/100"
+  },
+  {
+    "tick": 1352,
+    "date": "2026-12-25",
+    "narrative": "Tick 1352: quiet tick.",
+    "changes": "quiet tick",
     "metrics": "population 46.6K \u00b7 treasury 11.3K GC \u00b7 stability 61/100 \u00b7 pollution 39/100"
   }
 ]
