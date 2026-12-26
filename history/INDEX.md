@@ -291,3 +291,4 @@
 | 280 | [law-280](../world/laws/law-280.md) | [#1631](https://github.com/ordinary9843/gitizens/issues/1631) Strengthen Industry | 0+1 0-1 | 2026-12-24 |
 | 281 | [law-281](../world/laws/law-281.md) | [#1632](https://github.com/ordinary9843/gitizens/issues/1632) Strengthen Defense | 0+1 0-1 | 2026-12-25 |
 | 282 | [law-282](../world/laws/law-282.md) | [#1633](https://github.com/ordinary9843/gitizens/issues/1633) Strengthen Education | 0+1 0-1 | 2026-12-26 |
+| 283 | [law-283](../world/laws/law-283.md) | [#1635](https://github.com/ordinary9843/gitizens/issues/1635) Strengthen Defense | 0+1 0-1 | 2026-12-26 |

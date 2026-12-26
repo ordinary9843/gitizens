@@ -1,6 +1,6 @@
 # World State
 
-*Last updated: 2026-12-26*
+*Last updated: 2026-12-26 — [Law 283](laws/law-283.md)*
 
 ---
 
@@ -9,9 +9,9 @@
 | Field | Value |
 |-------|-------|
 | Era | Modern Era |
-| Laws enacted | 282 |
+| Laws enacted | 283 |
 | Last enacted | 2026-12-26 |
-| Treasury | 10,640 Git Coins |
+| Treasury | 10,384 Git Coins |
 
 ### Policy
 
@@ -21,7 +21,7 @@
 | Industry | 86/100 |
 | Welfare | 88/100 |
 | Green Policy | 95/100 |
-| Defense | 86/100 |
+| Defense | 91/100 |
 | Pollution *(derived)* | 39/100 |
 
 ---
