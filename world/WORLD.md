@@ -1,6 +1,6 @@
 # World State
 
-*Last updated: 2026-12-26 — [Law 282](laws/law-282.md)*
+*Last updated: 2026-12-26*
 
 ---
 
@@ -17,7 +17,7 @@
 
 | Metric | Value |
 |--------|-------|
-| Education | 90/100 |
+| Education | 95/100 |
 | Industry | 86/100 |
 | Welfare | 88/100 |
 | Green Policy | 95/100 |

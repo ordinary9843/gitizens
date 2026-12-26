@@ -1,12 +1,5 @@
 [
   {
-    "tick": 1343,
-    "date": "2026-12-22",
-    "narrative": "Tick 1343: quiet tick.",
-    "changes": "quiet tick",
-    "metrics": "population 46.3K \u00b7 treasury 13.6K GC \u00b7 stability 53/100 \u00b7 pollution 39/100"
-  },
-  {
     "tick": 1344,
     "date": "2026-12-23",
     "narrative": "Tick 1344: 1 law enacted.",
@@ -68,5 +61,12 @@
     "narrative": "Tick 1352: quiet tick.",
     "changes": "quiet tick",
     "metrics": "population 46.6K \u00b7 treasury 11.3K GC \u00b7 stability 61/100 \u00b7 pollution 39/100"
+  },
+  {
+    "tick": 1353,
+    "date": "2026-12-26",
+    "narrative": "Tick 1353: 1 law enacted \u00b7 event: Suspicious Alien Signal.",
+    "changes": "1 law enacted \u00b7 event: Suspicious Alien Signal",
+    "metrics": "population 46.6K \u00b7 treasury 10.6K GC \u00b7 stability 53/100 \u00b7 pollution 39/100"
   }
 ]
