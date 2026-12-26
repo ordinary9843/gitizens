@@ -1,6 +1,6 @@
 # World State
 
-*Last updated: 2026-12-26 — [Law 283](laws/law-283.md)*
+*Last updated: 2026-12-26*
 
 ---
 
@@ -11,7 +11,7 @@
 | Era | Modern Era |
 | Laws enacted | 283 |
 | Last enacted | 2026-12-26 |
-| Treasury | 10,384 Git Coins |
+| Treasury | 10,354 Git Coins |
 
 ### Policy
 
