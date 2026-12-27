@@ -1,6 +1,6 @@
 # World State
 
-*Last updated: 2026-12-27 — [Law 284](laws/law-284.md)*
+*Last updated: 2026-12-27*
 
 ---
 
