@@ -1,6 +1,6 @@
 # World State
 
-*Last updated: 2026-12-28 — [Law 285](laws/law-285.md)*
+*Last updated: 2026-12-28*
 
 ---
 
