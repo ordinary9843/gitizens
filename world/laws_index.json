@@ -1,13 +1,5 @@
 [
   {
-    "number": 88,
-    "title": "Strengthen Welfare",
-    "issue_number": 1179,
-    "issue_url": "https://github.com/ordinary9843/gitizens/issues/1179",
-    "enacted_date": "2026-08-10",
-    "era": "Crisis Age"
-  },
-  {
     "number": 89,
     "title": "Strengthen Green Policy",
     "issue_number": 1180,
@@ -1597,6 +1589,14 @@
     "issue_number": 1639,
     "issue_url": "https://github.com/ordinary9843/gitizens/issues/1639",
     "enacted_date": "2026-12-30",
+    "era": "Modern Era"
+  },
+  {
+    "number": 288,
+    "title": "Strengthen Welfare",
+    "issue_number": 1640,
+    "issue_url": "https://github.com/ordinary9843/gitizens/issues/1640",
+    "enacted_date": "2026-12-31",
     "era": "Modern Era"
   }
 ]
