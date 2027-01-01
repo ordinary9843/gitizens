@@ -1,6 +1,6 @@
 # World State
 
-*Last updated: 2027-01-01 — [Law 289](laws/law-289.md)*
+*Last updated: 2027-01-01*
 
 ---
 

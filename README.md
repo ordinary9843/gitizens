@@ -31,7 +31,7 @@ No admin. No server. Just a repo, some GitHub Actions, and the citizens who vote
 
 <!-- STATE_START -->
 **Era:** Modern Era | **Laws enacted:** 289 | [World state](world/WORLD.md)  
-**Next tick:** 2027-01-01T05:00:00Z UTC
+**Next tick:** 2027-01-01T12:00:00Z UTC
 <!-- STATE_END -->
 
 ---
