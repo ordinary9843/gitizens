@@ -298,3 +298,4 @@
 | 287 | [law-287](../world/laws/law-287.md) | [#1639](https://github.com/ordinary9843/gitizens/issues/1639) Strengthen Industry | 0+1 0-1 | 2026-12-30 |
 | 288 | [law-288](../world/laws/law-288.md) | [#1640](https://github.com/ordinary9843/gitizens/issues/1640) Strengthen Welfare | 0+1 0-1 | 2026-12-31 |
 | 289 | [law-289](../world/laws/law-289.md) | [#1641](https://github.com/ordinary9843/gitizens/issues/1641) Strengthen Education | 0+1 0-1 | 2027-01-01 |
+| 290 | [law-290](../world/laws/law-290.md) | [#1642](https://github.com/ordinary9843/gitizens/issues/1642) Strengthen Defense | 0+1 0-1 | 2027-01-02 |

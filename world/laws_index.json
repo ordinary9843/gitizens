@@ -1,13 +1,5 @@
 [
   {
-    "number": 90,
-    "title": "Strengthen Industry",
-    "issue_number": 1186,
-    "issue_url": "https://github.com/ordinary9843/gitizens/issues/1186",
-    "enacted_date": "2026-08-11",
-    "era": "Industrial Era"
-  },
-  {
     "number": 91,
     "title": "Strengthen Green Policy",
     "issue_number": 1187,
@@ -1597,6 +1589,14 @@
     "issue_number": 1641,
     "issue_url": "https://github.com/ordinary9843/gitizens/issues/1641",
     "enacted_date": "2027-01-01",
+    "era": "Modern Era"
+  },
+  {
+    "number": 290,
+    "title": "Strengthen Defense",
+    "issue_number": 1642,
+    "issue_url": "https://github.com/ordinary9843/gitizens/issues/1642",
+    "enacted_date": "2027-01-02",
     "era": "Modern Era"
   }
 ]
